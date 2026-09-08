@@ -1,83 +1,122 @@
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:000000,25:001100,50:00ff41,75:001100,100:000000&text=KAMRAN%20SAIFULLAH&fontColor=00ff41&fontSize=70&fontAlignY=38&desc=Security%20Researcher%20%E2%80%A2%20OffSec%20%E2%80%A2%20Ghost%20In%20The%20Wire&descAlignY=55&animation=fadeIn"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00FF41&center=true&vCenter=true&width=900&lines=Operating+from+%2Fdev%2Fnull;chmod+777+everything;sudo+rm+-rf+normal+life;The+system+was+never+safe;Security+Researcher+%7C+Offensive+Security+%7C+Red+Team"/>
-<br><br>
-<img src="https://img.shields.io/badge/STATUS-EXILED-00ff41?style=for-the-badge&logo=ghost&logoColor=00ff41&labelColor=000000"/>
-<img src="https://img.shields.io/badge/THREAT_LEVEL-FROG--CLASS-00ff41?style=for-the-badge&labelColor=000000"/>
-<img src="https://img.shields.io/badge/LOCATION-/dev/null-00ff41?style=for-the-badge&labelColor=000000"/>
-
+	<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:050505,45:071d19,72:00b37e,100:050505&text=KAMRAN%20SAIFULLAH&fontColor=ffffff&fontSize=58&fontAlignY=38&desc=SECURITY%20RESEARCHER%20%2F%2F%20OFFENSIVE%20SECURITY%20%2F%2F%20RED%20TEAM&descAlignY=57&descSize=16&animation=fadeIn" alt="Kamran Saifullah" />
 </div>
 
----
-
 <div align="center">
-
-# ⚡ SYSTEM TELEMETRY
-
-<img height="180em" src="https://streak-stats.demolab.com?user=deFr0ggy&theme=chartreuse-dark&hide_border=true&background=00000000&ring=00ff41&fire=00ff41&currStreakLabel=00ff41"/>
-
+	<a href="https://github.com/deFr0ggy"><img src="https://img.shields.io/badge/GitHub-deFr0ggy-0b0f0e?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub" /></a>
+	<a href="https://www.linkedin.com/in/kamransaifullah"><img src="https://img.shields.io/badge/LinkedIn-Kamran%20Saifullah-0b0f0e?style=for-the-badge&logo=linkedin&logoColor=0a66c2" alt="LinkedIn" /></a>
+	<a href="https://x.com/deFr0ggy"><img src="https://img.shields.io/badge/X-@deFr0ggy-0b0f0e?style=for-the-badge&logo=x&logoColor=ffffff" alt="X" /></a>
 </div>
-
----
-
-<div align="center">
-
-# 🧠 LOADOUT
-
-<img src="https://skillicons.dev/icons?i=python,bash,linux,docker,git,js,ts,nodejs,mongodb,mysql,kali,vscode&theme=dark"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Penetration%20Testing-00ff41?style=for-the-badge&labelColor=000000"/>
-<img src="https://img.shields.io/badge/Web%20Exploitation-00ff41?style=for-the-badge&labelColor=000000"/>
-<img src="https://img.shields.io/badge/Reverse%20Engineering-00ff41?style=for-the-badge&labelColor=000000"/>
 
 <br>
 
-<img src="https://img.shields.io/badge/OSINT-00ff41?style=for-the-badge&labelColor=000000"/>
-<img src="https://img.shields.io/badge/Threat%20Intel-00ff41?style=for-the-badge&labelColor=000000"/>
-<img src="https://img.shields.io/badge/CTF%20%2F%20Wargames-00ff41?style=for-the-badge&labelColor=000000"/>
-
+<div align="center">
+	<img src="https://img.shields.io/github/followers/deFr0ggy?style=flat-square&color=00b37e&label=FOLLOWERS" alt="GitHub followers" />
+	<img src="https://img.shields.io/github/commit-activity/y/deFr0ggy/deFr0ggy?style=flat-square&color=00b37e&label=COMMITS%20THIS%20YEAR" alt="Commits this year" />
+	<img src="https://img.shields.io/github/last-commit/deFr0ggy/deFr0ggy?style=flat-square&color=00b37e&label=PROFILE%20UPDATED" alt="Profile last updated" />
 </div>
 
----
+> I investigate how systems fail, build tools that make security work sharper, and turn strange behavior into useful signal.
+
+<table>
+	<tr>
+		<td width="58%" valign="top">
+
+## `whoami`
+
+Security researcher focused on offensive security, web application testing, and practical tooling. I enjoy moving between a clean proof of concept, a noisy log stream, and the uncomfortable question hidden between them.
+
+Currently exploring:
+
+- Red-team workflows and attack-surface discovery
+- Web exploitation and security automation
+- OSINT, threat intelligence, and research tooling
+- CTFs, wargames, and reverse engineering
+
+
+## `now_playing`
+
+```text
+ROLE       security researcher
+MODE       curious / methodical
+BASE       /dev/null
+STATUS     investigating
+SIGNAL     green
+```
+</table>
+
+## `toolkit`
 
 <div align="center">
-
-# 🌐 ESTABLISH CONNECTION
-
-<a href="https://twitter.com/deFr0ggy">
-<img src="https://img.shields.io/badge/Twitter-@deFr0ggy-00ff41?style=for-the-badge&logo=twitter&logoColor=00ff41&labelColor=000000"/>
-</a>
-
-<a href="https://www.linkedin.com/in/kamransaifullah">
-<img src="https://img.shields.io/badge/LinkedIn-kamransaifullah-00ff41?style=for-the-badge&logo=linkedin&logoColor=00ff41&labelColor=000000"/>
-</a>
-
+	<img src="https://skillicons.dev/icons?i=python,bash,linux,docker,git,js,ts,nodejs,mongodb,mysql,kali,vscode&theme=dark" alt="Python, Bash, Linux, Docker, Git, JavaScript, TypeScript, Node.js, MongoDB, MySQL, Kali Linux, and VS Code" />
 </div>
 
----
+<div align="center">
+	<img src="https://img.shields.io/badge/Offensive%20Security-00b37e?style=flat-square&logoColor=white" alt="Offensive Security" />
+	<img src="https://img.shields.io/badge/Web%20Security-00b37e?style=flat-square&logoColor=white" alt="Web Security" />
+	<img src="https://img.shields.io/badge/Automation-00b37e?style=flat-square&logoColor=white" alt="Automation" />
+	<img src="https://img.shields.io/badge/Threat%20Research-00b37e?style=flat-square&logoColor=white" alt="Threat Research" />
+	<img src="https://img.shields.io/badge/OSINT-00b37e?style=flat-square&logoColor=white" alt="OSINT" />
+</div>
+
+## `telemetry`
 
 <div align="center">
+	<img height="180" src="https://streak-stats.demolab.com?user=deFr0ggy&theme=transparent&hide_border=true&ring=00b37e&fire=00b37e&currStreakLabel=00b37e&sideLabels=9aa5a1&currStreakNum=ffffff&sideNums=ffffff&dates=75807a" alt="GitHub contribution streak" />
+</div>
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark"/>
+## `research_log`
+
+<table align="center">
+	<tr>
+		<td width="50%" valign="top">
+
+### Currently exploring
+
+- Attack-surface discovery and red-team workflows
+- Web exploitation and security automation
+- OSINT and threat intelligence pipelines
+- Reverse engineering, CTFs, and wargames
+
+### Working principles
+
+- Make the finding reproducible
+- Prefer signal over noise
+- Automate the boring parts
+- Document the path from hypothesis to evidence
+	</tr>
+</table>
+
+<div align="center">
+	<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution graph" />
+</div>
+
+## `signal`
+
+<div align="center">
+	<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random quote" />
+</div>
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=deFr0ggy&style=for-the-badge&color=00ff41&labelColor=000000"/>
+<div align="center">
+	<img src="https://komarev.com/ghpvc/?username=deFr0ggy&style=flat-square&color=00b37e&label=PROFILE%20SIGNALS" alt="Profile views" />
+</div>
 
-<br><br>
+<br>
 
-```txt
+<div align="center">
+
+```text
 [ SYSTEM STATUS : ONLINE ]
-[ ANOMALY       : ACTIVE ]
-[ ACCESS LEVEL  : ROOT ]
+[ RESEARCH      : ACTIVE ]
+[ ACCESS LEVEL  : ROOT   ]
 ```
 
-### > the frog community didn't understand me.
+*Stay curious. Test everything.*
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:000000,25:001100,50:00ff41,75:001100,100:000000"/>
+</div>
 
+<div align="center">
+	<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:050505,45:071d19,72:00b37e,100:050505" alt="" />
 </div>
