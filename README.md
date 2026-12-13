@@ -94,8 +94,9 @@ signal   : ▂▃▅▇█ strong
 <div align="center">
 	<img height="180" src="https://streak-stats.demolab.com?user=deFr0ggy&hide_border=true&background=0b0221&ring=f72585&fire=4cc9f0&currStreakLabel=f72585&sideLabels=b388ff&currStreakNum=ffffff&sideNums=ffffff&dates=8d7bc4&stroke=3a0ca3" alt="GitHub contribution streak" />
 	<br><br>
-	<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=deFr0ggy&bg_color=0b0221&color=b388ff&line=f72585&point=4cc9f0&area=true&area_color=7209b7&title_color=4cc9f0&hide_border=true&custom_title=%F0%9F%8C%A0%20Signal%20strength%20over%20time" alt="Contribution activity graph" />
+	<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=deFr0ggy&theme=radical" alt="Contribution activity graph" />
 </div>
+
 
 ## 🐍 `orbital_trace`
 
